@@ -1,0 +1,60 @@
+.App{
+    background-color: brown;
+    color: white;
+    font-size: xx-large;
+    font-weight: bolder;
+    text-align: center;
+    justify-content: center;
+}
+
+.App {
+  height: 200px;
+  width: 400px;
+ margin-left: 200px;
+ padding-top: 20%;
+ animation: stretch;
+  animation-duration: 18s; 
+  animation-timing-function: ease ease-in; 
+  animation-direction: alternate;
+  animation-iteration-count: infinite;
+  animation-delay: 8s;
+  
+}
+@keyframes stretch {
+  0% {
+  
+    background-color: red;
+    
+  }
+  10%{
+    background-color: aqua;
+  }
+  20%{
+    background-color: brown;
+  }
+  30%{
+    background-color: blueviolet;
+  }
+  40%{
+    background-color: grey;
+  }
+  50% {
+    background-color: orange;
+  }
+  60%{
+    background-color: purple;
+  }
+  70%{
+    background-color: black;
+  }
+  80%{
+    background-color: green;
+  }
+  90%{
+    background-color: pink;
+  }
+  100% {
+   
+    background-color: rgb(56, 13, 136);
+  }
+}
